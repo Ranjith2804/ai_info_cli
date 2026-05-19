@@ -2,7 +2,7 @@
 
 Install locally with `pip install -e .`
 
-Install from GitHub with `pip install git+https://github.com/<your-user>/<your-repo>.git`
+Install from GitHub with `pip install git+https://github.com/ranjith2804/ai_info_cli.git`
 
 `ai-terminal` is a keyboard-driven terminal dashboard for tracking AI models, tools, research, news, and GitHub activity in one Textual TUI.
 
